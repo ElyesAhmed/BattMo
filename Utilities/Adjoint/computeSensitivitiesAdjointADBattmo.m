@@ -36,7 +36,7 @@ function sens = computeSensitivitiesAdjointADBattmo(setup, states, params, getOb
 %          sens.(paramName) = paramValue
 %
 
-    assert(isa(params{1}, 'ModelParameter'), ...
+    assert(isa(params{1}, 'ModelParameterScaled'), ...
            'Parameters must be initialized using ''ModelParameter''.')
 
     opt = struct('LinearSolver', []);
